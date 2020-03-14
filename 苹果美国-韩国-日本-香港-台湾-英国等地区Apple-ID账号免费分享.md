@@ -39,7 +39,7 @@ Apple ID 可用于登录各种 Apple 产品/软件，例如 iMessage，iCloud，
 <img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc4X.xpXrb8dgY!/800?w5=531&h5=941&rf=viewer_421" alt="海外苹果ID批发" width="170" height="300">
 
 # 海外苹果Apple ID 独立账号付费购买【推荐】
-<img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc4X.xpXrb8dgY!/800?w5=531&h5=941&rf=viewer_421" alt="海外苹果ID批发" width="150" height="200">
+<img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc43ZtrXtSKVSE!/800?w5=800&h5=1096&rf=viewer_421" alt="海外苹果ID批发" width="150" height="200">
 
 
 
