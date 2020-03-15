@@ -22,7 +22,7 @@ Apple ID 可用于登录各种 Apple 产品/软件，例如 iMessage，iCloud，
 
 【1】美区 apple id 密码：Aa112211(用完麻烦退出)
 
-[推荐低价全新美区ID购买](https://url.cn/5KlfJUz)
+[推荐低价全新美区ID购买](http://url.cn/5V0iCRJ)
 
 【2】美区 apple id 账号：if580123@icloud.com(必须在蓝色 AppStore软件里面登录使用)
 
