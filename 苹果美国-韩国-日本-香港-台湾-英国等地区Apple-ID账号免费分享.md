@@ -22,7 +22,7 @@ Apple ID 可用于登录各种 Apple 产品/软件，例如 iMessage，iCloud，
 
 【1】美区 apple id 密码：Aa112211(用完麻烦退出)
 
-[推荐低价全新美区ID购买](http://url.cn/5V0iCRJ)
+[推荐低价海外全新Apple ID购买](http://url.cn/5V0iCRJ)
 
 【2】美区 apple id 账号：if580123@icloud.com(必须在蓝色 AppStore软件里面登录使用)
 
@@ -38,7 +38,7 @@ Apple ID 可用于登录各种 Apple 产品/软件，例如 iMessage，iCloud，
 <img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc4YOxpXlZKcwY!/800?w5=529&h5=942&rf=viewer_421" alt="海外苹果ID批发" width="170" height="300">
 <img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc4X.xpXrb8dgY!/800?w5=531&h5=941&rf=viewer_421" alt="海外苹果ID批发" width="170" height="300">
 
-# 海外苹果Apple ID 独立账号付费购买【推荐】
+# 海外苹果ID批发群
 <img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc43ZtrXtSKVSE!/800?w5=800&h5=1096&rf=viewer_421" alt="海外苹果ID批发" width="150" height="200">
 
 
