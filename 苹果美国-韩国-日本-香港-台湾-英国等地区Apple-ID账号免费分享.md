@@ -33,7 +33,7 @@ Apple ID 可用于登录各种 Apple 产品/软件，例如 iMessage，iCloud，
 【3】香港 apple id 密码：Aa12211(用完麻烦退出)
 
 # 注意：千万不要在 iCloud 登陆
-<img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc4O8t8Xg5yYjM!/800?w5=1600&h5=788&rf=viewer_421" alt="海外苹果ID批发" width="170" height="300">
+<img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc4O8t8Xg5yYjM!/800?w5=1600&h5=788&rf=viewer_421" alt="海外苹果ID批发">
 
 # 海外苹果ID批发群
 <img src="http://qungz.photo.store.qq.com/qun-qungz/V514lCOL4XRIiE2BVV6126FyAa1N30ja/V5bCgAxMDgwNjQ5OTc43ZtrXtSKVSE!/800?w5=800&h5=1096&rf=viewer_421" alt="海外苹果ID批发" width="150" height="200">
